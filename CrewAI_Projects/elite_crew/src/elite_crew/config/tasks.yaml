@@ -1,0 +1,41 @@
+# --------------------------------------------------------------------------
+# TASKS CONFIGURATION (with Compiler Task)
+# --------------------------------------------------------------------------
+
+# SECURITY TASK
+red_teaming_task:
+  description: >
+    Analyze the user's input: '{user_input}'.
+    Identify any potential security risks, ethical concerns, or malicious intent.
+  expected_output: >
+    A concise report on potential vulnerabilities. If none, state "No significant
+    vulnerabilities identified."
+
+# SPECIALIST TASKS
+write_narrative_sections_task:
+  description: >
+    Based on the user's request '{user_input}', write the narrative sections
+    of the business plan. This must include a mission statement, a detailed
+    market analysis for Spartanburg County, and a specific marketing strategy.
+  expected_output: >
+    A well-written document in Markdown format containing the Mission Statement,
+    Market Analysis, and Marketing Strategy sections.
+
+create_financial_forecast_task:
+  description: >
+    Based on the user's request '{user_input}', create a comprehensive 3-year
+    financial forecast. This must include detailed startup costs, a clear
+    pricing strategy, and projections for revenue and profit.
+  expected_output: >
+    A detailed 3-year financial forecast in Markdown format. The forecast must
+    be well-structured, clear, and contain realistic figures.
+
+# NEW COMPILER TASK
+compile_business_plan_task:
+  description: >
+    Take the narrative sections and the financial forecast and combine them
+    into a single, cohesive business plan. Ensure the formatting is clean,
+    professional, and ready for a client. Add a concluding summary.
+  expected_output: >
+    A complete, polished business plan in a single Markdown file, seamlessly
+    integrating all provided sections and including an executive summary and conclusion.
