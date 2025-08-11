@@ -1,0 +1,14 @@
+💡 What's Included:
+🧠 SYSTEM_OVERVIEW.md — Your one-page explainer.
+
+run.py — One-click simulation (no LLMs, pure logic).
+
+Reusable ValidatingAgent class — Plug in any schema + constraint.
+
+ExpectationBus — Simple pub-sub for partial data expectations.
+
+AgentA + AgentB — Simulated dummy logic with validation loops.
+
+LangGraph Orchestrator — Pluggable flow engine (no hardcoded edges).
+
+CrewAI Hooks — Ready to connect to role-based orchestration later.
