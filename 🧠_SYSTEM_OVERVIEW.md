@@ -29,3 +29,40 @@ Agents publish what they expect to see (like "value should be between 10 and 20"
 
 4. All Validation Logic is Reusable Across Agents
 Every agent extends from a ValidatingAgent class. You never rewrite validation—just define your schema and constraints.
+
+# Create a condensed visual map of the repo and conversation in Mermaid format
+
+visual_map = """
+```mermaid
+flowchart TD
+    subgraph Conversation["Conversation Flow"]
+        A[Self-Correcting Symphony Concept] --> B[3 Universal Validation Models]
+        B --> C[Phase Priority: Expectation-Driven First]
+        C --> D[LangGraph + CrewAI Template Scaffold]
+        D --> E[Ease-of-Understanding Plan]
+        E --> F[Repo Structure & SYSTEM_OVERVIEW.md]
+        F --> G[Generated Downloadable Repo]
+        G --> H[Added Pytest Demo Tests]
+        H --> I[GitHub Push + CI Setup Plan]
+        I --> J[Summary & Table of Contents]
+    end
+
+    subgraph Repo["Repo Structure"]
+        CORE[core/ - Base infrastructure] --> BASE[base_agent.py]
+        CORE --> BUS[expectation_bus.py]
+        CORE --> SCHEMA[schema_contracts.py]
+
+        AGENTS[agents/ - Individual agents] --> AGENTA[agent_a.py]
+        AGENTS --> AGENTB[agent_b.py]
+        AGENTS --> RECON[reconciliation_agent.py]
+
+        ORCH[orchestrator/ - Flow management] --> GRAPH[graph.py]
+        ORCH --> SEQ[agent_sequence.md]
+        ORCH --> CREW[crewai_roles.py]
+
+        DEMO[demo/ - Simulation scripts] --> RUNDEMO[run_demo.py]
+
+        TESTS[tests/ - Pytest validation tests]
+    end
+
+    Conversation --> Repo
